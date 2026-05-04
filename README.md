@@ -9,7 +9,7 @@ Built as a hands-on learning project while returning to work after a career brea
 
 ## Live Demo
 
-[Add your Streamlit Cloud URL here after deployment]
+https://docmind-2vwdrrsggcujhoyoyvsqqu.streamlit.app/
 
 ---
 
